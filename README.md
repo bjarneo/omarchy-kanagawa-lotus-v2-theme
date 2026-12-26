@@ -2,9 +2,7 @@
 
 This light theme pairs the Kanagawa Lotus palette with four Stillframe wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Cranes, Red Bridge, Daybreak, Lotus](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Cranes, Red Bridge, Daybreak, Lotus](screenshots/gallery.webp)
 
 ## Install
 
